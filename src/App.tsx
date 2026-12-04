@@ -23,7 +23,7 @@ const defaultData: Record<NodeKind, AppNodeData> = {
   junction: { kind: 'junction', label: '', network: 'both' },
 };
 
-// Твой большой массив tpData (оставляем без изменений)
+// Твой массив tpData (оставляем как есть)
 const tpData: Record<number, { type: 'both' | 'tram' | 'trolley', feeders: string[] }> = {
   1: { type: 'both', feeders: ['0110: от Комсомольской до ул. Ленина', '0120: от ул. Ленина до ул. Красноармейская', '0130: резерв (для 3510/3501)', '0170: от ПК-112(ул. Гагарина) до ст. Пионерская х/Чекистов', '0180: от ст. Пионерская до ПК 112 (ул Гагарина) х/ВГТЗ', '0190: ст. Пионерская до СИ перед въездом в СП-2'] },
   2: { type: 'both', feeders: ['0210: от северного въезда Центрального стадиона до п/ст №2', '0220: от п/ст №2 до Возрождения', '0230: от пл. Возрождения до проспекта Металлургов', 'Д-4: депо №4: Д-41, Д-42', '0240: от СИ Центрального стадиона оп. 244 до СИ п/ст 2 оп.219', '0250: от СИ п/ст 2 оп. 219 до СИ ост. Возрождения оп.192', '0260: от СИ ост. Возрождения оп. 192 до СИ перед ост.ЗКО оп.169', '0270: от СИ ост.ЗКО оп.169 до СИ (до рампы) ЗКО оп.164-165'] },
@@ -63,19 +63,14 @@ const sampleNodes: Node[] = Object.entries(tpData).map(([num, data], index) => {
   const isTram = data.type === 'tram';
   const isTrolley = data.type === 'trolley';
   const isBoth = data.type === 'both';
-  
   return {
     id: `tp-${num}`,
     type: 'substation',
     position: { x: 200 + (index % 6) * 200, y: 150 + Math.floor(index / 6) * 200 },
     data: {
-      kind: 'substation',
-      label: num,
-      network: data.type,
-      hasTram: isTram || isBoth,
-      hasTrolley: isTrolley || isBoth,
-      feederCount: data.feeders.length,
-      feeders: data.feeders,
+      kind: 'substation', label: num, network: data.type,
+      hasTram: isTram || isBoth, hasTrolley: isTrolley || isBoth,
+      feederCount: data.feeders.length, feeders: data.feeders,
     } as any
   };
 });
@@ -91,15 +86,14 @@ function AppInner() {
   const [showLabels, setShowLabels] = useState(true);
   const [modalNode, setModalNode] = useState<Node | null>(null);
   const [loaded, setLoaded] = useState(false);
-  
   const [searchQuery, setSearchQuery] = useState('');
-  
   const [isDrawing, setIsDrawing] = useState(false);
   const [customLines, setCustomLines] = useState<{ x: number, y: number }[][]>([]);
   const [currentLine, setCurrentLine] = useState<{ x: number, y: number }[]>([]);
 
-  // ИСТОРИЯ ДЛЯ ОТМЕНЫ ДЕЙСТВИЙ
-  const [history, setHistory] = useState<{ nodes: Node[], edges: Edge[], customLines: { x: number, y: number }[][] }[]>([]);
+  // ИСТОРИЯ: past (прошлое) и future (будущее для Redo)
+  const [past, setPast] = useState<string[]>([]);
+  const [future, setFuture] = useState<string[]>([]);
 
   const fileRef = useRef<HTMLInputElement>(null);
   const { screenToFlowPosition, setCenter } = useReactFlow();
@@ -107,11 +101,10 @@ function AppInner() {
   useEffect(() => {
     loadSchema().then((s) => {
       if (s && s.nodes?.length) { 
-        setNodes(s.nodes); 
-        setEdges(s.edges); 
-        if (s.customLines) setCustomLines(s.customLines);
+        setNodes(s.nodes); setEdges(s.edges); if (s.customLines) setCustomLines(s.customLines);
+      } else { 
+        setNodes(sampleNodes); setEdges(sampleEdges); 
       }
-      else { setNodes(sampleNodes); setEdges(sampleEdges); }
       setLoaded(true);
     });
   }, [setNodes, setEdges]);
@@ -122,32 +115,52 @@ function AppInner() {
     return () => clearTimeout(t);
   }, [nodes, edges, customLines, loaded]);
 
-  // Сохранение снимка текущего состояния
-  const saveToHistory = () => {
-    setHistory(prev => {
-      const newHistory = [...prev, { nodes: [...nodes], edges: [...edges], customLines: [...customLines] }];
-      if (newHistory.length > 30) return newHistory.slice(1);
-      return newHistory;
+  // Функция создания снимка
+  const takeSnapshot = () => {
+    const snapshot = JSON.stringify({ nodes, edges, customLines });
+    setPast(prev => {
+      const newPast = [...prev, snapshot];
+      if (newPast.length > 50) return newPast.slice(1);
+      return newPast;
     });
+    setFuture([]); // Очищаем redo при новом действии
   };
 
-  // Отмена действия
   const undo = () => {
-    if (history.length === 0) return;
-    const previous = history[history.length - 1];
-    setNodes(previous.nodes);
-    setEdges(previous.edges);
-    setCustomLines(previous.customLines);
-    setHistory(prev => prev.slice(0, -1)); // Удаляем последний снимок из истории
+    if (past.length === 0) return;
+    const currentSnapshot = JSON.stringify({ nodes, edges, customLines });
+    const previousSnapshot = past[past.length - 1];
+    
+    const parsed = JSON.parse(previousSnapshot);
+    setNodes(parsed.nodes);
+    setEdges(parsed.edges);
+    setCustomLines(parsed.customLines);
+    
+    setPast(prev => prev.slice(0, -1));
+    setFuture(prev => [...prev, currentSnapshot]);
+  };
+
+  const redo = () => {
+    if (future.length === 0) return;
+    const currentSnapshot = JSON.stringify({ nodes, edges, customLines });
+    const nextSnapshot = future[future.length - 1];
+    
+    const parsed = JSON.parse(nextSnapshot);
+    setNodes(parsed.nodes);
+    setEdges(parsed.edges);
+    setCustomLines(parsed.customLines);
+    
+    setFuture(prev => prev.slice(0, -1));
+    setPast(prev => [...prev, currentSnapshot]);
   };
 
   const onConnect = useCallback((c: Connection) => {
-    saveToHistory();
+    takeSnapshot();
     setEdges((eds) => addEdge({ ...c, type: 'smoothstep', data: { network: 'both' } }, eds));
   }, [setEdges, nodes, edges, customLines]);
 
   const addNode = (kind: NodeKind) => {
-    saveToHistory();
+    takeSnapshot();
     const id = nanoid(8);
     const newNode: Node = {
       id, type: kind,
@@ -156,6 +169,13 @@ function AppInner() {
     };
     setNodes((ns) => [...ns, newNode]);
     setSelected(id);
+  };
+
+  const deleteNode = (id: string) => {
+    takeSnapshot();
+    setNodes((ns) => ns.filter((n) => n.id !== id));
+    setEdges((es) => es.filter((e) => e.source !== id && e.target !== id));
+    setSelected(null);
   };
 
   const visibleNodes = useMemo(() => {
@@ -200,12 +220,6 @@ function AppInner() {
   const updateNodeData = (id: string, patch: any) => {
     setNodes((ns) => ns.map((n) => n.id === id ? { ...n, data: { ...n.data, ...patch } } : n));
   };
-  const deleteNode = (id: string) => {
-    saveToHistory();
-    setNodes((ns) => ns.filter((n) => n.id !== id));
-    setEdges((es) => es.filter((e) => e.source !== id && e.target !== id));
-    setSelected(null);
-  };
 
   const exportJson = () => {
     const blob = new Blob([JSON.stringify({ nodes, edges, customLines }, null, 2)], { type: 'application/json' });
@@ -214,12 +228,13 @@ function AppInner() {
     a.href = url; a.download = 'ks-schema-' + new Date().toISOString().slice(0, 10) + '.json';
     a.click(); URL.revokeObjectURL(url);
   };
+  
   const importJson = async (file: File) => {
     try {
       const txt = await file.text();
       const data = JSON.parse(txt);
       if (Array.isArray(data.nodes) && Array.isArray(data.edges)) {
-        saveToHistory();
+        takeSnapshot();
         setNodes(data.nodes); setEdges(data.edges); setSelected(null);
         if (data.customLines) setCustomLines(data.customLines);
         alert('Загружено объектов: ' + data.nodes.length);
@@ -234,24 +249,14 @@ function AppInner() {
         
         <div style={{ position: 'relative', marginLeft: '10px' }}>
           <input
-            type="text"
-            placeholder="Поиск (например, 35)..."
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
+            type="text" placeholder="Поиск (например, 35)..."
+            value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)}
             style={{ padding: '5px 10px', borderRadius: '4px', border: 'none', width: '180px', color: '#333' }}
           />
           {searchResults.length > 0 && (
-            <div style={{ 
-              position: 'absolute', top: '100%', left: 0, width: '100%', 
-              background: 'white', color: '#333', borderRadius: '4px', 
-              boxShadow: '0 4px 6px rgba(0,0,0,0.2)', marginTop: '4px', zIndex: 1000 
-            }}>
+            <div style={{ position: 'absolute', top: '100%', left: 0, width: '100%', background: 'white', color: '#333', borderRadius: '4px', boxShadow: '0 4px 6px rgba(0,0,0,0.2)', marginTop: '4px', zIndex: 1000 }}>
               {searchResults.map((n) => (
-                <div
-                  key={n.id}
-                  onClick={() => handleSearchSelect(n)}
-                  style={{ padding: '8px 10px', cursor: 'pointer', borderBottom: '1px solid #eee', fontSize: '13px' }}
-                >
+                <div key={n.id} onClick={() => handleSearchSelect(n)} style={{ padding: '8px 10px', cursor: 'pointer', borderBottom: '1px solid #eee', fontSize: '13px' }}>
                   <strong>{n.data.kind === 'substation' ? 'ТП' : ''} {String(n.data.label || '')}</strong>
                 </div>
               ))}
@@ -273,23 +278,36 @@ function AppInner() {
           <option value="tram">Трамвай</option>
           <option value="trolley">Троллейбус</option>
         </select>
+
         {admin && (
           <>
-            <button 
-              onClick={undo} 
-              disabled={history.length === 0}
-              style={{ background: history.length > 0 ? '#e67e22' : '#7f8c8d', opacity: history.length > 0 ? 1 : 0.5 }}
-            >
-              ↶ Отменить
-            </button>
+            {/* Кнопки Отмены и Возврата */}
+            <div style={{ display: 'flex', gap: '4px', marginLeft: '10px' }}>
+              <button 
+                onClick={undo} 
+                disabled={past.length === 0}
+                style={{ background: past.length > 0 ? '#e67e22' : '#7f8c8d', opacity: past.length > 0 ? 1 : 0.5 }}
+              >
+                ↶ Отменить ({past.length})
+              </button>
+              <button 
+                onClick={redo} 
+                disabled={future.length === 0}
+                style={{ background: future.length > 0 ? '#27ae60' : '#7f8c8d', opacity: future.length > 0 ? 1 : 0.5 }}
+              >
+                ↷ Вернуть ({future.length})
+              </button>
+            </div>
+            
             <button onClick={() => addNode('substation')}>+ ТП</button>
             <button onClick={() => addNode('rdz')}>+ РДЗ</button>
             <button onClick={() => addNode('si')}>+ СИ</button>
             <button onClick={() => addNode('junction')}>+ Узел</button>
+            
             <button 
               onClick={() => {
                 if (isDrawing && currentLine.length > 1) {
-                  saveToHistory();
+                  takeSnapshot();
                   setCustomLines([...customLines, currentLine]);
                 }
                 setIsDrawing(!isDrawing);
@@ -321,7 +339,8 @@ function AppInner() {
             setSelected(n.id);
             setModalNode(n);
           }}
-          onNodeDragStop={admin ? () => saveToHistory() : undefined}
+          // ВАЖНО: Сохраняем историю ПЕРЕД перетаскиванием
+          onNodeDragStart={admin ? takeSnapshot : undefined}
           onPaneClick={(e) => {
             if (!isDrawing) {
               setSelected(null);
