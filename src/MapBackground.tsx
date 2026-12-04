@@ -24,11 +24,15 @@ export function MapBackground({
   const [trolleys, setTrolleys] = useState<string[]>([]);
   const [stops, setStops] = useState<{name: string, x: number, y: number}[]>([]);
 
-  useEffect(() => {
+    useEffect(() => {
+    // Берем базовый путь из Vite
+    const base = import.meta.env.BASE_URL;
+
     Promise.all([
-      fetch('/streets.geojson').then(r => r.json()).catch(() => ({ features: [] })),
-      fetch('/export.geojson').then(r => r.json()).catch(() => ({ features: [] })),
-      fetch('/stops.geojson').then(r => r.json()).catch(() => ({ features: [] }))
+      fetch(`${base}streets.geojson`).then(r => r.json()).catch(() => ({ features: [] })),
+      fetch(`${base}export.geojson`).then(r => r.json()).catch(() => ({ features: [] })),
+      fetch(`${base}stops.geojson`).then(r => r.json()).catch(() => ({ features: [] }))
+    ]).then(([streetsData, transitData, stopsData]) => {
     ]).then(([streetsData, transitData, stopsData]) => {
       
       const streetPaths: string[] = [];
