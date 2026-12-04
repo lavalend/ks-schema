@@ -25,7 +25,7 @@ export function MapBackground({
   const [stops, setStops] = useState<{name: string, x: number, y: number}[]>([]);
 
   useEffect(() => {
-    const base = import.meta.env.BASE_URL;
+    const base = (import.meta as any).env.BASE_URL;
 
     Promise.all([
       fetch(`${base}streets.geojson`).then(r => r.json()).catch(() => ({ features: [] })),
