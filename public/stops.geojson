@@ -1,0 +1,5416 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-04T09:44:21Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/419038090",
+      "properties": {
+        "@id": "node/419038090",
+        "name": "Заводоуправление",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6061586,
+          48.4889483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419038108",
+      "properties": {
+        "@id": "node/419038108",
+        "name": "Нефтезаводмонтаж",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5983427,
+          48.4942772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419038515",
+      "properties": {
+        "@id": "node/419038515",
+        "name": "Дворец культуры «Царицын»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5797293,
+          48.5069637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419040081",
+      "properties": {
+        "@id": "node/419040081",
+        "name": "Судоверфь",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5355243,
+          48.5156362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419040410",
+      "properties": {
+        "@id": "node/419040410",
+        "name": "Канал имени Ленина",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5582431,
+          48.5162478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419059627",
+      "properties": {
+        "@id": "node/419059627",
+        "name": "Протезный завод",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4954616,
+          48.6914785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419059974",
+      "properties": {
+        "@id": "node/419059974",
+        "name": "Радомская улица",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4708669,
+          48.68785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419060038",
+      "properties": {
+        "@id": "node/419060038",
+        "name": "Радомская улица",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4701967,
+          48.6881376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419060119",
+      "properties": {
+        "@id": "node/419060119",
+        "name": "Радомская улица",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4712131,
+          48.6878484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419063445",
+      "properties": {
+        "@id": "node/419063445",
+        "name": "Каспийская",
+        "public_transport": "stop_position",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5031667,
+          48.7220908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419067364",
+      "properties": {
+        "@id": "node/419067364",
+        "name": "Завод «Газоаппарат»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5008599,
+          48.731452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419069942",
+      "properties": {
+        "@id": "node/419069942",
+        "light_rail": "yes",
+        "name": "Площадь Возрождения",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5498844,
+          48.7508563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419077381",
+      "properties": {
+        "@id": "node/419077381",
+        "name": "Улица Александра Матросова",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5501707,
+          48.7891143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419078124",
+      "properties": {
+        "@id": "node/419078124",
+        "name": "Улица Хользунова",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5555966,
+          48.7852112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419629742",
+      "properties": {
+        "@id": "node/419629742",
+        "name": "Школа № 36",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4671852,
+          48.7249899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419629762",
+      "properties": {
+        "@id": "node/419629762",
+        "name": "Краснознаменская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5035477,
+          48.7107887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/419629769",
+      "properties": {
+        "@id": "node/419629769",
+        "name": "Детский центр",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5078221,
+          48.706133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/586055416",
+      "properties": {
+        "@id": "node/586055416",
+        "name": "Завод «Рембыттехника»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4428353,
+          48.652501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/586055437",
+      "properties": {
+        "@id": "node/586055437",
+        "name": "Обувная фабрика",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4401147,
+          48.6478203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/808536557",
+      "properties": {
+        "@id": "node/808536557",
+        "name": "Кинотеатр «Юбилейный»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.564852,
+          48.5170777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/808536565",
+      "properties": {
+        "@id": "node/808536565",
+        "name": "Улица Марийская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5701241,
+          48.5134983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/808536571",
+      "properties": {
+        "@id": "node/808536571",
+        "name": "Клуб «Строитель»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5739556,
+          48.5108965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/808536578",
+      "properties": {
+        "@id": "node/808536578",
+        "name": "Бульвар Энгельса",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.541889,
+          48.5141939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/808536606",
+      "properties": {
+        "@id": "node/808536606",
+        "name": "Проспект Героев Сталинграда",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5470133,
+          48.5141459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/808536613",
+      "properties": {
+        "@id": "node/808536613",
+        "name": "Судоверфь",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.53529,
+          48.5157835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/808536618",
+      "properties": {
+        "@id": "node/808536618",
+        "name": "Клуб «Строитель»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5745474,
+          48.5105309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/808536629",
+      "properties": {
+        "@id": "node/808536629",
+        "name": "Кинотеатр «Юбилейный»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5640726,
+          48.5174144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/813582641",
+      "properties": {
+        "@id": "node/813582641",
+        "name": "Улица Командира Рудь",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5841793,
+          48.5039806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/813582646",
+      "properties": {
+        "@id": "node/813582646",
+        "name": "Улица Командира Рудь",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5836272,
+          48.5043029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/813582648",
+      "properties": {
+        "@id": "node/813582648",
+        "name": "Овощная база",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5940837,
+          48.4972405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/813582651",
+      "properties": {
+        "@id": "node/813582651",
+        "name": "Депо №3",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5891211,
+          48.5006052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/813582653",
+      "properties": {
+        "@id": "node/813582653",
+        "name": "Овощная база",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5930116,
+          48.4979057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/813582655",
+      "properties": {
+        "@id": "node/813582655",
+        "name": "Депо №3",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5879935,
+          48.5013283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/870213426",
+      "properties": {
+        "@id": "node/870213426",
+        "light_rail": "yes",
+        "name": "ТРК «Европа»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5382605,
+          48.7272877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/870213578",
+      "properties": {
+        "@id": "node/870213578",
+        "light_rail": "yes",
+        "name": "Площадь Чекистов",
+        "network": "Волгоградский скоростной трамвай",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5054605,
+          48.7022875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/870222147",
+      "properties": {
+        "@id": "node/870222147",
+        "light_rail": "yes",
+        "name": "Центральный парк культуры и отдыха",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5398895,
+          48.7297988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/870258511",
+      "properties": {
+        "@id": "node/870258511",
+        "light_rail": "yes",
+        "name": "Стадион «Монолит»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5675299,
+          48.7708726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/918304803",
+      "properties": {
+        "@id": "node/918304803",
+        "name": "7-я клиническая больница",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4521609,
+          48.6759502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/918304819",
+      "properties": {
+        "@id": "node/918304819",
+        "name": "Улица Чебышева",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4560802,
+          48.6695052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/918304825",
+      "properties": {
+        "@id": "node/918304825",
+        "name": "Путепроводная",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4552044,
+          48.6874817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/918304839",
+      "properties": {
+        "@id": "node/918304839",
+        "name": "Улица Интернациональная",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4498763,
+          48.6794519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/918304845",
+      "properties": {
+        "@id": "node/918304845",
+        "name": "Улица Кабардинская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4511764,
+          48.6835488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/918716233",
+      "properties": {
+        "@id": "node/918716233",
+        "name": "Улица КИМ",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5052056,
+          48.6955201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1082198979",
+      "properties": {
+        "@id": "node/1082198979",
+        "light_rail": "yes",
+        "name": "Хлебозавод",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5986494,
+          48.7920541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1082199028",
+      "properties": {
+        "@id": "node/1082199028",
+        "light_rail": "yes",
+        "name": "Стадион \"Волгоград-Арена\"",
+        "name:de": "Stadion Wolgograd-Arena",
+        "name:en": "Volgograd-Arena Stadium",
+        "name:fr": "Stade Volgograd-Arena",
+        "name:pl": "Stadion Wolgograd-Arena",
+        "name:pt": "Estádio Volgograd-Arena",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5446304,
+          48.7358897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1082199033",
+      "properties": {
+        "@id": "node/1082199033",
+        "light_rail": "yes",
+        "name": "Дворец спорта",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5490133,
+          48.7463781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1082199046",
+      "properties": {
+        "@id": "node/1082199046",
+        "light_rail": "yes",
+        "name": "Больница Ильича",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5826948,
+          48.781743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1082199093",
+      "properties": {
+        "@id": "node/1082199093",
+        "light_rail": "yes",
+        "name": "Завод «Баррикады»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5753743,
+          48.7768419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1082199096",
+      "properties": {
+        "@id": "node/1082199096",
+        "light_rail": "yes",
+        "name": "Мамаев курган",
+        "name:de": "Mamajew-Hügel",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5471658,
+          48.7392946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1082199129",
+      "properties": {
+        "@id": "node/1082199129",
+        "light_rail": "yes",
+        "name": "Водоотстой / Автоцентр",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5920769,
+          48.7865026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1082199141",
+      "properties": {
+        "@id": "node/1082199141",
+        "light_rail": "yes",
+        "name": "Гимназия №14 / Школа № 31",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.571184,
+          48.7739691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1082199151",
+      "properties": {
+        "@id": "node/1082199151",
+        "light_rail": "yes",
+        "name": "Улица имени 39-й Гвардейской дивизии",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5546767,
+          48.7569704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1130760569",
+      "properties": {
+        "@id": "node/1130760569",
+        "name": "Областная больница",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4910332,
+          48.7154317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1130760582",
+      "properties": {
+        "@id": "node/1130760582",
+        "name": "Улица Маршала Рокоссовского",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.496423,
+          48.7140839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1141979726",
+      "properties": {
+        "@id": "node/1141979726",
+        "name": "Полевая",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6225546,
+          48.4777802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1141979767",
+      "properties": {
+        "@id": "node/1141979767",
+        "name": "АО «Каустик»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6370434,
+          48.4679226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1141979951",
+      "properties": {
+        "@id": "node/1141979951",
+        "name": "Монолитспецстрой",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6304601,
+          48.4723756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1141980072",
+      "properties": {
+        "@id": "node/1141980072",
+        "name": "Волгохимремонт",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.615717,
+          48.4824331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1147715527",
+      "properties": {
+        "@id": "node/1147715527",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "Парк Памяти",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "yes",
+        "sign": "yes",
+        "tactile_paving": "no",
+        "trolleybus": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6234856,
+          48.8154207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1147789002",
+      "properties": {
+        "@id": "node/1147789002",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "Новая Спартановка",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6280873,
+          48.8172431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1147789035",
+      "properties": {
+        "@id": "node/1147789035",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "Новая Спартановка",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6267163,
+          48.8169373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1238412809",
+      "properties": {
+        "@id": "node/1238412809",
+        "name": "Стадион «Монолит»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.566818,
+          48.7712099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1245638739",
+      "properties": {
+        "@id": "node/1245638739",
+        "name": "Академический колледж",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4969648,
+          48.7358236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1247157755",
+      "properties": {
+        "@id": "node/1247157755",
+        "name": "Качинский рынок",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4977866,
+          48.7349105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1252489745",
+      "properties": {
+        "@id": "node/1252489745",
+        "name": "Агентство воздушных сообщений",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4885949,
+          48.7455184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1252489746",
+      "properties": {
+        "@id": "node/1252489746",
+        "name": "Завод ЖБИ",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4742466,
+          48.7667461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1252489748",
+      "properties": {
+        "@id": "node/1252489748",
+        "name": "Волгоградский мясокомбинат",
+        "old_name": "Комплекс \"Русь\"",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4778213,
+          48.7614045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1252489751",
+      "properties": {
+        "@id": "node/1252489751",
+        "name": "Улица Землячки",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4837292,
+          48.7524891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1252489753",
+      "properties": {
+        "@id": "node/1252489753",
+        "name": "Улица Двинская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5079411,
+          48.7247823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1252489760",
+      "properties": {
+        "@id": "node/1252489760",
+        "name": "Академия МВД",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4799309,
+          48.7582327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1279362444",
+      "properties": {
+        "@id": "node/1279362444",
+        "light_rail": "yes",
+        "name": "ТЮЗ",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.488912,
+          48.6904718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1279362456",
+      "properties": {
+        "@id": "node/1279362456",
+        "light_rail": "yes",
+        "name": "Ельшанка",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4709132,
+          48.6810101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1295108839",
+      "properties": {
+        "@id": "node/1295108839",
+        "name": "Улица Триумфальная",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5523594,
+          48.7829362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1322127427",
+      "properties": {
+        "@id": "node/1322127427",
+        "name": "Улица Хользунова",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5555846,
+          48.7852349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1322127480",
+      "properties": {
+        "@id": "node/1322127480",
+        "name": "Улица Кузнецова",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5638669,
+          48.7718462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677381",
+      "properties": {
+        "@id": "node/1376677381",
+        "name": "Вагонное депо",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4764683,
+          48.6905528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677382",
+      "properties": {
+        "@id": "node/1376677382",
+        "name": "Вагонное депо",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.476821,
+          48.6908666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677383",
+      "properties": {
+        "@id": "node/1376677383",
+        "name": "Станция Волгоград-2",
+        "name:de": "Wolgograd 2",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4792914,
+          48.6922935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677384",
+      "properties": {
+        "@id": "node/1376677384",
+        "name": "Станция Волгоград-2",
+        "name:de": "Wolgograd 2",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4798105,
+          48.6926967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677385",
+      "properties": {
+        "@id": "node/1376677385",
+        "name": "Голубинская улица — Учебный комбинат",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5009801,
+          48.7103987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677386",
+      "properties": {
+        "@id": "node/1376677386",
+        "name": "Голубинская улица — Учебный комбинат",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5017561,
+          48.7108865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677387",
+      "properties": {
+        "@id": "node/1376677387",
+        "name": "Кожгалантерейная фабрика",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4660855,
+          48.6915371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677388",
+      "properties": {
+        "@id": "node/1376677388",
+        "name": "Кожгалантерейная фабрика",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4658746,
+          48.6916251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677391",
+      "properties": {
+        "@id": "node/1376677391",
+        "name": "Улица Милиционера Буханцева",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4850321,
+          48.6960197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677392",
+      "properties": {
+        "@id": "node/1376677392",
+        "name": "Улица Моздокская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4890708,
+          48.6994012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677398",
+      "properties": {
+        "@id": "node/1376677398",
+        "name": "Острогожская улица",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4639252,
+          48.6926185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677400",
+      "properties": {
+        "@id": "node/1376677400",
+        "name": "Улица Ростовская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4915204,
+          48.7023414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677401",
+      "properties": {
+        "@id": "node/1376677401",
+        "name": "Улица Ростовская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4917087,
+          48.7026419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677402",
+      "properties": {
+        "@id": "node/1376677402",
+        "name": "Улица Череповецкая",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4606876,
+          48.6906884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677403",
+      "properties": {
+        "@id": "node/1376677403",
+        "name": "Улица Череповецкая",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4596853,
+          48.6909718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677416",
+      "properties": {
+        "@id": "node/1376677416",
+        "name": "Радомская улица",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4704007,
+          48.6883768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677466",
+      "properties": {
+        "@id": "node/1376677466",
+        "name": "Мончегорская улица",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4539506,
+          48.6908609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677505",
+      "properties": {
+        "@id": "node/1376677505",
+        "name": "Улица Милиционера Буханцева",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4848769,
+          48.6958538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677587",
+      "properties": {
+        "@id": "node/1376677587",
+        "name": "Строительный техникум",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4969742,
+          48.708635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376677588",
+      "properties": {
+        "@id": "node/1376677588",
+        "name": "Строительный техникум",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4969999,
+          48.7087199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1411005642",
+      "properties": {
+        "@id": "node/1411005642",
+        "name": "Улица Нижнеамурская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5526499,
+          48.787551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1411007110",
+      "properties": {
+        "@id": "node/1411007110",
+        "name": "Улица Поддубного",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5448606,
+          48.7748426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1411007111",
+      "properties": {
+        "@id": "node/1411007111",
+        "name": "Улица Маршала Ерёменко",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5457116,
+          48.771021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1411007114",
+      "properties": {
+        "@id": "node/1411007114",
+        "name": "Рынок «Северный»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5447543,
+          48.7713885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1411007117",
+      "properties": {
+        "@id": "node/1411007117",
+        "name": "Улица Генерала Штеменко",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5472901,
+          48.7792463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1411007119",
+      "properties": {
+        "@id": "node/1411007119",
+        "name": "Улица Поддубного",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5447313,
+          48.774447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1411007122",
+      "properties": {
+        "@id": "node/1411007122",
+        "name": "Улица Маршала Ерёменко",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5464416,
+          48.7708028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1411007132",
+      "properties": {
+        "@id": "node/1411007132",
+        "name": "Улица Генерала Штеменко",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5476572,
+          48.7796979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1442497737",
+      "properties": {
+        "@id": "node/1442497737",
+        "name": "Завод «Заря Волгограда»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4544154,
+          48.6665314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1444833821",
+      "properties": {
+        "@id": "node/1444833821",
+        "gortransvolga:smscode": "576",
+        "name": "Молодёжный центр «Россия»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4922609,
+          48.7679157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1444833849",
+      "properties": {
+        "@id": "node/1444833849",
+        "name": "Улица 51-й Гвардейской дивизии",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4785707,
+          48.7674013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1444833853",
+      "properties": {
+        "@id": "node/1444833853",
+        "name": "Лицей №7",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5005643,
+          48.7681574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1444833866",
+      "properties": {
+        "@id": "node/1444833866",
+        "name": "Жилгородок",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5043685,
+          48.7699133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1444833871",
+      "properties": {
+        "@id": "node/1444833871",
+        "name": "Поликлиника №18",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4842223,
+          48.7676123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1444833887",
+      "properties": {
+        "@id": "node/1444833887",
+        "name": "Улица 51-й Гвардейской дивизии",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4778284,
+          48.7673319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1444833918",
+      "properties": {
+        "@id": "node/1444833918",
+        "name": "Поликлиника №18",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4844818,
+          48.7676528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1444833941",
+      "properties": {
+        "@id": "node/1444833941",
+        "gortransvolga:smscode": "580",
+        "name": "Молодёжный центр «Россия»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4928749,
+          48.7679689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463860430",
+      "properties": {
+        "@id": "node/1463860430",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "Детский Центр",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5085341,
+          48.7058475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463860432",
+      "properties": {
+        "@id": "node/1463860432",
+        "alt_name": "Дом Союзов",
+        "bench": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Магазин Современник",
+        "public_transport": "platform",
+        "route_ref": "88;8А;41А;10;15;15А;35;2;55;9;22;89Э;10А;3С;23А;50;98;110;160;174;260;4;246;70А",
+        "share_taxi": "yes",
+        "shelter": "yes",
+        "trolleybus": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5123706,
+          48.7038989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463860433",
+      "properties": {
+        "@id": "node/1463860433",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Детский Центр",
+        "public_transport": "platform",
+        "shelter": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5086816,
+          48.7061085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463860437",
+      "properties": {
+        "@id": "node/1463860437",
+        "alt_name": "Медицинский университет",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Аллея Героев",
+        "public_transport": "platform",
+        "route_ref": "2;3С;4;8А;9;10;15;15А;22;23А;35;41А;50;52Э;70А;88;98;110;160;174;246;260",
+        "share_taxi": "yes",
+        "shelter": "yes",
+        "trolleybus": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5156044,
+          48.7065781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463860439",
+      "properties": {
+        "@id": "node/1463860439",
+        "name": "Проспект Маршала Жукова",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5031334,
+          48.7212601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463860440",
+      "properties": {
+        "@id": "node/1463860440",
+        "name": "Проспект Маршала Жукова",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5038114,
+          48.721723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867109",
+      "properties": {
+        "@id": "node/1463867109",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "ЦПКиО",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5397497,
+          48.729795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867110",
+      "properties": {
+        "@id": "node/1463867110",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Бакинская улица",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5362148,
+          48.724751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867112",
+      "properties": {
+        "@id": "node/1463867112",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ярмарка \"Восток\"",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5510365,
+          48.7535552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867113",
+      "properties": {
+        "@id": "node/1463867113",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Площадь Ленина",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5300615,
+          48.717655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867114",
+      "properties": {
+        "@id": "node/1463867114",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Порт-Саида",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5243162,
+          48.7113246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867115",
+      "properties": {
+        "@id": "node/1463867115",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Дворец Спорта",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5486412,
+          48.7467165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867116",
+      "properties": {
+        "@id": "node/1463867116",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Стадион \"Волгоград-Арена\"",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5437086,
+          48.7358308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867117",
+      "properties": {
+        "@id": "node/1463867117",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Дворец Спорта",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5489443,
+          48.7464211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867118",
+      "properties": {
+        "@id": "node/1463867118",
+        "bench": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Мамаев курган",
+        "name:de": "Mamajew-Hügel",
+        "name:en": "Mamayev Kurgan",
+        "public_transport": "platform",
+        "shelter": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5464713,
+          48.7393054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867119",
+      "properties": {
+        "@id": "node/1463867119",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Улица 7-й Гвардейской",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5338837,
+          48.7217568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867120",
+      "properties": {
+        "@id": "node/1463867120",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Мамаев курган",
+        "name:de": "Mamajew-Hügel",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5470936,
+          48.7395092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867121",
+      "properties": {
+        "@id": "node/1463867121",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Бакинская улица",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.536125,
+          48.7239386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867123",
+      "properties": {
+        "@id": "node/1463867123",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Улица 7-й Гвардейской",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5341227,
+          48.7216116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867124",
+      "properties": {
+        "@id": "node/1463867124",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Площадь Возрождения",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5493198,
+          48.751732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867125",
+      "properties": {
+        "@id": "node/1463867125",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Площадь Возрождения",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5495049,
+          48.7509504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867127",
+      "properties": {
+        "@id": "node/1463867127",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Комсомольская",
+        "name:de": "Komsomolskaja",
+        "name:en": "Komsomolskaya",
+        "public_transport": "platform",
+        "route_ref": "3С;4;8А;9;10;15;15А;21;22;23А;35;41А;52Э;50;98;110;160;174;246;260",
+        "share_taxi": "yes",
+        "shelter": "yes",
+        "trolleybus": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5190523,
+          48.7079799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867130",
+      "properties": {
+        "@id": "node/1463867130",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Порт Саида",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5234713,
+          48.7115086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867131",
+      "properties": {
+        "@id": "node/1463867131",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "Комсомольская",
+        "name:de": "Komsomolskaja",
+        "name:en": "Komsomolskaya",
+        "public_transport": "platform",
+        "route_ref": "8А",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.518372,
+          48.7082846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867132",
+      "properties": {
+        "@id": "node/1463867132",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Стадион \"Волгоград-Арена\"",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5445356,
+          48.7359554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867133",
+      "properties": {
+        "@id": "node/1463867133",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Площадь Возрождения",
+        "public_transport": "platform",
+        "shelter": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5498616,
+          48.7512156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867134",
+      "properties": {
+        "@id": "node/1463867134",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Площадь Ленина",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5304451,
+          48.7171984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1463867138",
+      "properties": {
+        "@id": "node/1463867138",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "ЦПКиО",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5395136,
+          48.7298923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1586548169",
+      "properties": {
+        "@id": "node/1586548169",
+        "name": "Завод «Ахтуба»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4837745,
+          48.7170996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1586548185",
+      "properties": {
+        "@id": "node/1586548185",
+        "name": "Завод «Ахтуба»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4837873,
+          48.7171185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1586548186",
+      "properties": {
+        "@id": "node/1586548186",
+        "name": "Областная больница",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.490487,
+          48.7155316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1586548187",
+      "properties": {
+        "@id": "node/1586548187",
+        "name": "Улица Раздольная",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4742465,
+          48.7208777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1586548188",
+      "properties": {
+        "@id": "node/1586548188",
+        "name": "Улица Раздольная",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4736738,
+          48.7211001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1586548189",
+      "properties": {
+        "@id": "node/1586548189",
+        "name": "Улица Маршала Рокоссовского",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4967565,
+          48.7139571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1586548204",
+      "properties": {
+        "@id": "node/1586548204",
+        "name": "Школа № 82",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4767863,
+          48.7197668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1586548207",
+      "properties": {
+        "@id": "node/1586548207",
+        "name": "Школа № 82",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4765406,
+          48.7198392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588915",
+      "properties": {
+        "@id": "node/1632588915",
+        "name": "Агенство воздушных сообщений",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.488627,
+          48.7453927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588917",
+      "properties": {
+        "@id": "node/1632588917",
+        "name": "Академия МВД",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4798556,
+          48.7582624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588921",
+      "properties": {
+        "@id": "node/1632588921",
+        "name": "Завод «Газоаппарат»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5009947,
+          48.7312728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588925",
+      "properties": {
+        "@id": "node/1632588925",
+        "name": "Улица Двинская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5078952,
+          48.7247616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588929",
+      "properties": {
+        "@id": "node/1632588929",
+        "name": "Завод ЖБИ",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4743408,
+          48.7672408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588930",
+      "properties": {
+        "@id": "node/1632588930",
+        "name": "Жилгородок",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.504299,
+          48.7701785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588934",
+      "properties": {
+        "@id": "node/1632588934",
+        "name": "Академический колледж",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.496922,
+          48.7358014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588945",
+      "properties": {
+        "@id": "node/1632588945",
+        "name": "Волгоградский мясокомбинат",
+        "old_name": "Комплекс \"Русь\"",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4778159,
+          48.7613167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588949",
+      "properties": {
+        "@id": "node/1632588949",
+        "name": "Лицей №7",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.500795,
+          48.7681942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588953",
+      "properties": {
+        "@id": "node/1632588953",
+        "name": "Улица Землячки",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4837495,
+          48.7523835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588956",
+      "properties": {
+        "@id": "node/1632588956",
+        "name": "Улица Хорошева",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4915026,
+          48.7417251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588958",
+      "properties": {
+        "@id": "node/1632588958",
+        "name": "Центр детского творчества",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.486057,
+          48.7491418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588959",
+      "properties": {
+        "@id": "node/1632588959",
+        "name": "Центр детского творчества",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4859836,
+          48.7491877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588960",
+      "properties": {
+        "@id": "node/1632588960",
+        "name": "Улица Эльтонская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5046905,
+          48.7274841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632588963",
+      "properties": {
+        "@id": "node/1632588963",
+        "name": "Улица Эльтонская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5045212,
+          48.7275888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1632589000",
+      "properties": {
+        "@id": "node/1632589000",
+        "name": "Улица Кубанская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4992136,
+          48.7184525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1779452524",
+      "properties": {
+        "@id": "node/1779452524",
+        "name": "Улица Кабардинская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.450864,
+          48.6836144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1779460561",
+      "properties": {
+        "@id": "node/1779460561",
+        "name": "Улица 35-й Гвардейской дивизии",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4510126,
+          48.6628222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1779460591",
+      "properties": {
+        "@id": "node/1779460591",
+        "name": "Улица 35-й Гвардейской дивизии",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4500611,
+          48.6617759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1779460755",
+      "properties": {
+        "@id": "node/1779460755",
+        "name": "Улица Интернациональная",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4500437,
+          48.6794247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1779460800",
+      "properties": {
+        "@id": "node/1779460800",
+        "name": "7-я клиническая больница",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4520956,
+          48.6764307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1782353029",
+      "properties": {
+        "@id": "node/1782353029",
+        "name": "Волгоградский кооперативный институт",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4527396,
+          48.672704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1805185162",
+      "properties": {
+        "@id": "node/1805185162",
+        "name": "Протезный завод",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4955868,
+          48.6915918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3035178435",
+      "properties": {
+        "@id": "node/3035178435",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "Улица Ватутина",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5744967,
+          48.7883977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3035178436",
+      "properties": {
+        "@id": "node/3035178436",
+        "bench": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "Улица Ватутина",
+        "note": "Новая, после переноса",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5751789,
+          48.7888222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3035178456",
+      "properties": {
+        "@id": "node/3035178456",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ополченская улица",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.581429,
+          48.7904411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3035178457",
+      "properties": {
+        "@id": "node/3035178457",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Тарифная улица",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5805834,
+          48.7905108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3077378438",
+      "properties": {
+        "@id": "node/3077378438",
+        "light_rail": "yes",
+        "name": "Профсоюзная",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5001323,
+          48.6971273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3077378448",
+      "properties": {
+        "@id": "node/3077378448",
+        "light_rail": "yes",
+        "name": "ТЮЗ",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.488946,
+          48.6904447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3077378462",
+      "properties": {
+        "@id": "node/3077378462",
+        "light_rail": "yes",
+        "name": "Ельшанка",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4709595,
+          48.6809344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3077378496",
+      "properties": {
+        "@id": "node/3077378496",
+        "light_rail": "yes",
+        "name": "ТРК «Европа»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.538202,
+          48.727295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3077378497",
+      "properties": {
+        "@id": "node/3077378497",
+        "light_rail": "yes",
+        "name": "Центральный парк культуры и отдыха",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5398471,
+          48.7298154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3170126677",
+      "properties": {
+        "@id": "node/3170126677",
+        "name": "Народная ярмарка",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4753069,
+          48.7651637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3170126678",
+      "properties": {
+        "@id": "node/3170126678",
+        "name": "Народная ярмарка",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4751871,
+          48.765256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3255340598",
+      "properties": {
+        "@id": "node/3255340598",
+        "name": "Улица Богунская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.561605,
+          48.7696103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3255340599",
+      "properties": {
+        "@id": "node/3255340599",
+        "name": "Улица Богунская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5615615,
+          48.7696338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3255340600",
+      "properties": {
+        "@id": "node/3255340600",
+        "name": "Улица Триумфальная",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5523378,
+          48.7829557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3312808790",
+      "properties": {
+        "@id": "node/3312808790",
+        "name": "Каспийская",
+        "public_transport": "stop_position",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5029348,
+          48.7218637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3323299966",
+      "properties": {
+        "@id": "node/3323299966",
+        "public_transport": "stop_position",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4387586,
+          48.6454391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3506692156",
+      "properties": {
+        "@id": "node/3506692156",
+        "name": "Завод «Волгограднефтемаш»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4462535,
+          48.6578151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3659655020",
+      "properties": {
+        "@id": "node/3659655020",
+        "name": "Завод «Волгограднефтемаш»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4459448,
+          48.6574037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3690761808",
+      "properties": {
+        "@id": "node/3690761808",
+        "name": "Улица Кубанская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4996619,
+          48.7181868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3932223312",
+      "properties": {
+        "@id": "node/3932223312",
+        "name": "Острогожская улица",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.463804,
+          48.6925888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4119301597",
+      "properties": {
+        "@id": "node/4119301597",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "площадь Куйбышева",
+        "public_transport": "platform",
+        "shelter": "no",
+        "tactile_paving": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4740617,
+          48.6777583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4223731697",
+      "properties": {
+        "@id": "node/4223731697",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Улица Космонавтов",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5104752,
+          48.7562747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5257541188",
+      "properties": {
+        "@id": "node/5257541188",
+        "name": "Улица Просвещения",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4554993,
+          48.6925502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5257541199",
+      "properties": {
+        "@id": "node/5257541199",
+        "name": "Улица Просвещения",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4555133,
+          48.6925662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5505649027",
+      "properties": {
+        "@id": "node/5505649027",
+        "light_rail": "yes",
+        "name": "Завод «Красный Октябрь»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5601443,
+          48.7630695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5644613940",
+      "properties": {
+        "@id": "node/5644613940",
+        "light_rail": "yes",
+        "name": "Стадион \"Волгоград-Арена\"",
+        "name:de": "Stadion Wolgograd-Arena",
+        "name:en": "Volgograd-Arena Stadium",
+        "name:fr": "Stade Volgograd-Arena",
+        "name:pl": "Stadion Wolgograd-Arena",
+        "name:pt": "Estádio Volgograd-Arena",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.544408,
+          48.7356934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5726098948",
+      "properties": {
+        "@id": "node/5726098948",
+        "light_rail": "yes",
+        "name": "Площадь Ленина",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5305491,
+          48.717689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5883091908",
+      "properties": {
+        "@id": "node/5883091908",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Библиотечная",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.557984,
+          48.7608095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5883091909",
+      "properties": {
+        "@id": "node/5883091909",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Библиотечная",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5574787,
+          48.7608193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5883091910",
+      "properties": {
+        "@id": "node/5883091910",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Театр Царицынская опера",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.561034,
+          48.7648404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5883091925",
+      "properties": {
+        "@id": "node/5883091925",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Ул. 39-й Гвардейской дивизии",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5548257,
+          48.7573072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5883091926",
+      "properties": {
+        "@id": "node/5883091926",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Ул. 39-й Гвардейской дивизии",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5542269,
+          48.7571468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452602",
+      "properties": {
+        "@id": "node/6718452602",
+        "light_rail": "yes",
+        "name": "Водоотстой / Автоцентр",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5921043,
+          48.7865498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452603",
+      "properties": {
+        "@id": "node/6718452603",
+        "light_rail": "yes",
+        "name": "Хлебозавод",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5986027,
+          48.7920644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452604",
+      "properties": {
+        "@id": "node/6718452604",
+        "light_rail": "yes",
+        "name": "ВГТЗ",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.602591,
+          48.7979641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452605",
+      "properties": {
+        "@id": "node/6718452605",
+        "light_rail": "yes",
+        "name": "Больница Ильича",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5826955,
+          48.7817765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452606",
+      "properties": {
+        "@id": "node/6718452606",
+        "light_rail": "yes",
+        "name": "Завод «Баррикады»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5757428,
+          48.777138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452607",
+      "properties": {
+        "@id": "node/6718452607",
+        "light_rail": "yes",
+        "name": "Гимназия №14 / Школа № 31",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5711518,
+          48.7739832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452608",
+      "properties": {
+        "@id": "node/6718452608",
+        "light_rail": "yes",
+        "name": "Стадион «Монолит»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.567539,
+          48.7709948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452613",
+      "properties": {
+        "@id": "node/6718452613",
+        "light_rail": "yes",
+        "name": "Завод «Красный Октябрь»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5600736,
+          48.7630416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452614",
+      "properties": {
+        "@id": "node/6718452614",
+        "light_rail": "yes",
+        "name": "Улица имени 39-й Гвардейской дивизии",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5547158,
+          48.7570887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452615",
+      "properties": {
+        "@id": "node/6718452615",
+        "light_rail": "yes",
+        "name": "Площадь Возрождения",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.549861,
+          48.7510122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452616",
+      "properties": {
+        "@id": "node/6718452616",
+        "light_rail": "yes",
+        "name": "Дворец спорта",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5489738,
+          48.746391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452617",
+      "properties": {
+        "@id": "node/6718452617",
+        "light_rail": "yes",
+        "name": "Мамаев курган",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5471503,
+          48.739382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452618",
+      "properties": {
+        "@id": "node/6718452618",
+        "light_rail": "yes",
+        "name": "Площадь Ленина",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.530361,
+          48.7177394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452619",
+      "properties": {
+        "@id": "node/6718452619",
+        "light_rail": "yes",
+        "name": "Комсомольская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5203107,
+          48.7089767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452621",
+      "properties": {
+        "@id": "node/6718452621",
+        "light_rail": "yes",
+        "name": "Пионерская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5095949,
+          48.7029647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452622",
+      "properties": {
+        "@id": "node/6718452622",
+        "light_rail": "yes",
+        "name": "Пионерская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5096012,
+          48.7029228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718452623",
+      "properties": {
+        "@id": "node/6718452623",
+        "light_rail": "yes",
+        "name": "Профсоюзная",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.500116,
+          48.6972414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6718456070",
+      "properties": {
+        "@id": "node/6718456070",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Улица Генерала Штеменко / Кинотеатр Юность",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5529006,
+          48.776438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6721185786",
+      "properties": {
+        "@id": "node/6721185786",
+        "light_rail": "yes",
+        "name": "Комсомольская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5199993,
+          48.7091874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8719355186",
+      "properties": {
+        "@id": "node/8719355186",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Школа №3",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6033109,
+          48.8018085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465489",
+      "properties": {
+        "@id": "node/9078465489",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "ТЮЗ",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4889685,
+          48.6902684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465490",
+      "properties": {
+        "@id": "node/9078465490",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "ТЮЗ",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.487879,
+          48.6900148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465491",
+      "properties": {
+        "@id": "node/9078465491",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Архитектурно-строительный университет",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4934749,
+          48.6930292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465492",
+      "properties": {
+        "@id": "node/9078465492",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Архитектурно-строительный университет",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4942795,
+          48.6938525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465493",
+      "properties": {
+        "@id": "node/9078465493",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Гостиница \"Южная\"",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4964012,
+          48.6951233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465494",
+      "properties": {
+        "@id": "node/9078465494",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Ворошиловский торговый центр",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5007125,
+          48.6976496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465495",
+      "properties": {
+        "@id": "node/9078465495",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Ворошиловский торговый центр",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5002677,
+          48.6972349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465496",
+      "properties": {
+        "@id": "node/9078465496",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Площадь Чекистов",
+        "public_transport": "platform",
+        "route_ref": "8А;41А;15А;10;110;2;55;15;88;89Э;3С;160;260;23А;50;174;4;246;70А",
+        "share_taxi": "yes",
+        "shelter": "yes",
+        "trolleybus": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.506049,
+          48.7006563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465497",
+      "properties": {
+        "@id": "node/9078465497",
+        "bus": "yes",
+        "name": "Площадь Чекистов",
+        "public_transport": "stop_position",
+        "share_taxi": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5049704,
+          48.7002244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465498",
+      "properties": {
+        "@id": "node/9078465498",
+        "alt_name": "Краснознаменская",
+        "bench": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "Магазин Современник",
+        "public_transport": "platform",
+        "route_ref": "2;3С;4;22;23А;50;70А;89Э;110;160;174;246;260",
+        "share_taxi": "yes",
+        "shelter": "yes",
+        "trolleybus": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5104165,
+          48.7032499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9078465499",
+      "properties": {
+        "@id": "node/9078465499",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Улица Тулака",
+        "public_transport": "platform",
+        "shelter": "no",
+        "tactile_paving": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4741968,
+          48.6784612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9471301170",
+      "properties": {
+        "@id": "node/9471301170",
+        "highway": "bus_stop",
+        "name": "Дворец Спорта",
+        "public_transport": "platform",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5493648,
+          48.7460962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9532268416",
+      "properties": {
+        "@id": "node/9532268416",
+        "name": "Улица Хорошева",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4916742,
+          48.7416166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9785276330",
+      "properties": {
+        "@id": "node/9785276330",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Улица Космонавтов",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5099396,
+          48.7563274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9810379479",
+      "properties": {
+        "@id": "node/9810379479",
+        "name": "Завод «Рембыттехника»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4430814,
+          48.6530127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9810393529",
+      "properties": {
+        "@id": "node/9810393529",
+        "name": "Завод «Заря Волгограда»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4545782,
+          48.6667779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446413",
+      "properties": {
+        "@id": "node/11010446413",
+        "name": "АО «Каустик»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6363851,
+          48.4683273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446421",
+      "properties": {
+        "@id": "node/11010446421",
+        "name": "Монолитспецстрой",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6305059,
+          48.4723917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446488",
+      "properties": {
+        "@id": "node/11010446488",
+        "name": "Полевая",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6225861,
+          48.4778078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446489",
+      "properties": {
+        "@id": "node/11010446489",
+        "name": "Волгохимремонт",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6157556,
+          48.4824655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446490",
+      "properties": {
+        "@id": "node/11010446490",
+        "name": "Заводоуправление",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6060986,
+          48.4890369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446491",
+      "properties": {
+        "@id": "node/11010446491",
+        "name": "Нефтезаводмонтаж",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5983827,
+          48.4943027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446495",
+      "properties": {
+        "@id": "node/11010446495",
+        "name": "Дворец культуры «Царицын»",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5797341,
+          48.5070153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446497",
+      "properties": {
+        "@id": "node/11010446497",
+        "name": "Улица Марийская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5701599,
+          48.5135194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446499",
+      "properties": {
+        "@id": "node/11010446499",
+        "name": "Канал имени Ленина",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5580303,
+          48.5162341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446500",
+      "properties": {
+        "@id": "node/11010446500",
+        "name": "Проспект Героев Сталинграда",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5465547,
+          48.5140907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11010446501",
+      "properties": {
+        "@id": "node/11010446501",
+        "name": "Бульвар Энгельса",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5417742,
+          48.5142557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11582563873",
+      "properties": {
+        "@id": "node/11582563873",
+        "name": "Улица Моздокская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4886098,
+          48.6990136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329505569",
+      "properties": {
+        "@id": "node/12329505569",
+        "name": "Экономико-технический колледж",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5526316,
+          48.7683643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329505570",
+      "properties": {
+        "@id": "node/12329505570",
+        "name": "Экономико-технический колледж",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5526595,
+          48.7683924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329505571",
+      "properties": {
+        "@id": "node/12329505571",
+        "name": "Проспект Металлургов",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5581395,
+          48.7663392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329505572",
+      "properties": {
+        "@id": "node/12329505572",
+        "name": "Проспект Металлургов",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5589718,
+          48.76665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329673154",
+      "properties": {
+        "@id": "node/12329673154",
+        "name": "Ворошиловский торговый центр",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4997253,
+          48.694066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329673155",
+      "properties": {
+        "@id": "node/12329673155",
+        "name": "Ворошиловский торговый центр",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4997503,
+          48.6940463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329673157",
+      "properties": {
+        "@id": "node/12329673157",
+        "name": "Улица Рабоче-Крестьянская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4932455,
+          48.6925508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329673158",
+      "properties": {
+        "@id": "node/12329673158",
+        "name": "Улица Рабоче-Крестьянская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4931539,
+          48.6926605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329673159",
+      "properties": {
+        "@id": "node/12329673159",
+        "name": "Улица Козловская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.490441,
+          48.6946079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329673160",
+      "properties": {
+        "@id": "node/12329673160",
+        "name": "Улица Козловская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4899938,
+          48.6948862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329673161",
+      "properties": {
+        "@id": "node/12329673161",
+        "name": "Улица Череповецкая",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.460464,
+          48.6905149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329673162",
+      "properties": {
+        "@id": "node/12329673162",
+        "name": "Путепроводная",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4550202,
+          48.6873926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329673163",
+      "properties": {
+        "@id": "node/12329673163",
+        "name": "Волгоградский кооперативный институт",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4529327,
+          48.672655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329673164",
+      "properties": {
+        "@id": "node/12329673164",
+        "name": "Улица Чебышева",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4560475,
+          48.6695122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12329699663",
+      "properties": {
+        "@id": "node/12329699663",
+        "name": "Обувная фабрика",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4406977,
+          48.6482243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12554533525",
+      "properties": {
+        "@id": "node/12554533525",
+        "bus": "yes",
+        "name": "Площадь Чекистов",
+        "public_transport": "stop_position",
+        "share_taxi": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5060157,
+          48.7006894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12752785159",
+      "properties": {
+        "@id": "node/12752785159",
+        "name": "Краснознаменская",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "start_date": "2025",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5031296,
+          48.7109538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13131436624",
+      "properties": {
+        "@id": "node/13131436624",
+        "highway": "bus_stop",
+        "name": "ТЦ Тулак",
+        "public_transport": "platform",
+        "route_ref": "8А",
+        "share_taxi": "yes",
+        "trolleybus": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4684294,
+          48.6716578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13974183065",
+      "properties": {
+        "@id": "node/13974183065",
+        "bench": "no",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Инструментальный завод",
+        "public_transport": "platform",
+        "route_ref": "8A;21;46С;68",
+        "shelter": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6369989,
+          48.8385013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13974183066",
+      "properties": {
+        "@id": "node/13974183066",
+        "bench": "no",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Инструментальный завод",
+        "public_transport": "platform",
+        "route_ref": "8A;21;46С;68",
+        "shelter": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6375564,
+          48.839118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13974215900",
+      "properties": {
+        "@id": "node/13974215900",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Оптово-строительный рынок",
+        "public_transport": "platform",
+        "route_ref": "8A",
+        "share_taxi": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4661892,
+          48.6692165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13974229201",
+      "properties": {
+        "@id": "node/13974229201",
+        "highway": "bus_stop",
+        "name": "Оптово-строительный рынок",
+        "public_transport": "platform",
+        "route_ref": "8A",
+        "shelter": "no",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4661873,
+          48.6690018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13974248918",
+      "properties": {
+        "@id": "node/13974248918",
+        "bus": "yes",
+        "name": "Комсомольская",
+        "name:de": "Komsomolskaja",
+        "name:en": "Komsomolskaya",
+        "public_transport": "stop_position",
+        "share_taxi": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5190089,
+          48.7080137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13977302107",
+      "properties": {
+        "@id": "node/13977302107",
+        "name": "ТЦ Тулак",
+        "public_transport": "stop_position",
+        "share_taxi": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4683339,
+          48.6716921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13978929729",
+      "properties": {
+        "@id": "node/13978929729",
+        "bus": "yes",
+        "name": "Оптово-строительный рынок",
+        "public_transport": "stop_position",
+        "share_taxi": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.4661912,
+          48.6691225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13983350866",
+      "properties": {
+        "@id": "node/13983350866",
+        "bus": "yes",
+        "name": "Комсомольская",
+        "name:de": "Komsomolskaja",
+        "name:en": "Komsomolskaya",
+        "public_transport": "stop_position",
+        "share_taxi": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5184202,
+          48.7082589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13983350867",
+      "properties": {
+        "@id": "node/13983350867",
+        "alt_name": "Медицинский университет",
+        "bus": "yes",
+        "name": "Аллея Героев",
+        "public_transport": "stop_position",
+        "share_taxi": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5156627,
+          48.7065417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13983482542",
+      "properties": {
+        "@id": "node/13983482542",
+        "bus": "yes",
+        "name": "Магазин Современник",
+        "public_transport": "stop_position",
+        "share_taxi": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5104835,
+          48.7031572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13983482543",
+      "properties": {
+        "@id": "node/13983482543",
+        "bus": "yes",
+        "name": "Магазин Современник",
+        "public_transport": "stop_position",
+        "share_taxi": "yes",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5122825,
+          48.7039577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13983506188",
+      "properties": {
+        "@id": "node/13983506188",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Площадь Чекистов",
+        "public_transport": "platform",
+        "route_ref": "8А;41А;15А;10;110;2;55;15;88;89Э;3С;160;260;23А;50;174;4;246;70А",
+        "share_taxi": "yes",
+        "shelter": "yes",
+        "trolleybus": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5048661,
+          48.7002925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14121868156",
+      "properties": {
+        "@id": "node/14121868156",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "trolleybus": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5515858,
+          48.7687352
+        ]
+      }
+    }
+  ]
+}

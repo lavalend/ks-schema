@@ -1,0 +1,125 @@
+﻿* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; font-family: -apple-system, system-ui, sans-serif; }
+
+.app { display: flex; flex-direction: column; height: 100vh; }
+
+.toolbar { display: flex; gap: 8px; padding: 8px 12px; background: #2c3e50; color: white; align-items: center; flex-wrap: wrap; }
+.toolbar button { background: #34495e; color: white; border: 1px solid #4a6278; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 13px; }
+.toolbar button:hover { background: #4a6278; }
+.toolbar select { background: #34495e; color: white; border: 1px solid #4a6278; padding: 4px 6px; border-radius: 4px; }
+.toolbar .toggle { display: flex; gap: 4px; align-items: center; font-size: 13px; cursor: pointer; }
+
+.canvas { flex: 1; position: relative; background: #f8f9fa; }
+
+.react-flow__handle { opacity: 0; transition: opacity 0.15s; width: 8px; height: 8px; background: #3498db; border: 1px solid white; }
+.react-flow__node:hover .react-flow__handle { opacity: 1; }
+.react-flow__node.selected .react-flow__handle { opacity: 1; }
+
+.node { font-family: 'SF Mono', Consolas, monospace; font-size: 11px; }
+.node.selected { outline: 2px solid #3498db; outline-offset: 2px; border-radius: 4px; }
+.node .node-label { text-align: center; font-size: 10px; color: #333; margin-top: 2px; font-weight: 600; }
+
+.substation { 
+  background: #fff; 
+  border: 2px solid #2c3e50; 
+  border-radius: 6px; /* Чуть меньше скругление */
+  padding: 4px 8px;  /* Было 8px 12px */
+  min-width: 55px;   /* Было 80px */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15); 
+}
+
+.substation .title { 
+  font-weight: bold; 
+  font-size: 11px;  /* Было 13px */
+  margin-bottom: 2px;
+}
+
+.substation .feeders { 
+  display: flex; 
+  gap: 3px; 
+  justify-content: center; 
+  margin-top: 2px;
+}
+
+.substation .feed { 
+  padding: 0px 4px; 
+  border-radius: 2px; 
+  font-size: 8px; /* Было 9px */
+  font-weight: bold; 
+}
+
+/* Убираем старые стили для .feed, если они мешают */
+.substation .feeders { display: flex; gap: 4px; justify-content: center; }
+.substation .feed { padding: 1px 5px; border-radius: 2px; font-size: 9px; font-weight: bold; }
+.substation .feed.tram { background: #3498db; color: white; }
+.substation .feed.trolley { background: #9b59b6; color: white; }
+
+.rdz, .si, .junction { display: flex; flex-direction: column; align-items: center; }
+.junction .dot { width: 12px; height: 12px; border-radius: 50%; background: #666; border: 2px solid white; box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
+
+.sidebar { position: absolute; right: 0; top: 48px; width: 300px; background: white; border-left: 1px solid #ddd; padding: 16px; box-shadow: -4px 0 12px rgba(0,0,0,0.08); z-index: 10; max-height: calc(100vh - 48px); overflow-y: auto; }
+.sidebar .close { float: right; background: none; border: none; font-size: 22px; cursor: pointer; line-height: 1; color: #666; }
+.sidebar h3 { margin: 0 0 12px 0; font-size: 14px; color: #2c3e50; }
+.sidebar label { display: block; margin: 10px 0; font-size: 12px; color: #555; }
+.sidebar input:not([type=checkbox]), .sidebar select, .sidebar textarea { width: 100%; padding: 5px 8px; margin-top: 4px; border: 1px solid #ccc; border-radius: 4px; font-size: 13px; font-family: inherit; }
+.sidebar input:disabled, .sidebar select:disabled, .sidebar textarea:disabled { background: #f5f5f5; color: #333; }
+.sidebar .danger { background: #e74c3c; color: white; border: none; padding: 8px; border-radius: 4px; cursor: pointer; width: 100%; margin-top: 16px; font-size: 13px; }
+.sidebar .danger:hover { background: #c0392b; }
+/* Стили для модального окна */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(2px);
+}
+
+.modal-content {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 85vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  position: relative;
+  font-family: -apple-system, system-ui, sans-serif;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px; right: 15px;
+  background: none; border: none;
+  font-size: 24px; cursor: pointer;
+  color: #999; line-height: 1;
+}
+.modal-close:hover { color: #333; }
+
+.modal-section {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #444;
+}
+
+.feeders-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0 0;
+  background: #f4f6f8;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+.feeders-list li {
+  padding: 6px 0;
+  border-bottom: 1px solid #e1e4e8;
+  font-size: 13px;
+}
+.feeders-list li:last-child { border-bottom: none; }
