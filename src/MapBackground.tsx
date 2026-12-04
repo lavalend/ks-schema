@@ -24,15 +24,13 @@ export function MapBackground({
   const [trolleys, setTrolleys] = useState<string[]>([]);
   const [stops, setStops] = useState<{name: string, x: number, y: number}[]>([]);
 
-    useEffect(() => {
-    // Берем базовый путь из Vite
+  useEffect(() => {
     const base = import.meta.env.BASE_URL;
 
     Promise.all([
       fetch(`${base}streets.geojson`).then(r => r.json()).catch(() => ({ features: [] })),
       fetch(`${base}export.geojson`).then(r => r.json()).catch(() => ({ features: [] })),
       fetch(`${base}stops.geojson`).then(r => r.json()).catch(() => ({ features: [] }))
-    ]).then(([streetsData, transitData, stopsData]) => {
     ]).then(([streetsData, transitData, stopsData]) => {
       
       const streetPaths: string[] = [];
@@ -95,22 +93,18 @@ export function MapBackground({
     >
       <svg style={{ overflow: 'visible', position: 'absolute', left: '50%', top: '50%' }}>
         
-        {/* 1. Улицы */}
         {streets.map((d, i) => (
           <path key={`street-${i}`} d={d} fill="none" stroke="#bdc3c7" strokeWidth={2} strokeOpacity={0.6} />
         ))}
 
-        {/* 2. Трамвай */}
         {(filter === 'all' || filter === 'tram') && trams.map((d, i) => (
           <path key={`tram-${i}`} d={d} fill="none" stroke="#3498db" strokeWidth={3} strokeOpacity={0.8} />
         ))}
 
-        {/* 3. Троллейбус */}
         {(filter === 'all' || filter === 'trolley') && trolleys.map((d, i) => (
           <path key={`trolley-${i}`} d={d} fill="none" stroke="#9b59b6" strokeWidth={3} strokeOpacity={0.8} />
         ))}
 
-        {/* 4. Остановки (точки и названия) */}
         {stops.map((s, i) => (
           <g key={`stop-${i}`}>
             <circle 
@@ -136,7 +130,6 @@ export function MapBackground({
           </g>
         ))}
 
-        {/* 5. Нарисованные вручную линии */}
         {customLines.map((line, i) => (
           <polyline
             key={`custom-${i}`}
@@ -148,7 +141,6 @@ export function MapBackground({
           />
         ))}
 
-        {/* 6. Текущая рисуемая линия */}
         {currentLine.length > 0 && (
           <polyline
             points={currentLine.map(p => `${p.x},${p.y}`).join(' ')}

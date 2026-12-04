@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
-  base: '/ks-schema/', // <-- ОБЯЗАТЕЛЬНО ДОЛЖНО БЫТЬ ЗДЕСЬ
+  base: '/ks-schema/', // <-- ВОТ ЭТА СТРОЧКА ОЧЕНЬ ВАЖНА!
   plugins: [
     react(),
     VitePWA({
@@ -14,7 +14,7 @@ export default defineConfig({
         description: 'Интерактивная схема контактной сети',
         theme_color: '#2c3e50',
         background_color: '#ffffff',
-        display: 'standalone',
+        display: 'standalone', // Скрывает адресную строку браузера
         icons: [
           {
             src: 'icon-512.png',
