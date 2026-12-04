@@ -23,6 +23,7 @@ const defaultData: Record<NodeKind, AppNodeData> = {
   junction: { kind: 'junction', label: '', network: 'both' },
 };
 
+// Твой большой массив tpData (оставляем без изменений)
 const tpData: Record<number, { type: 'both' | 'tram' | 'trolley', feeders: string[] }> = {
   1: { type: 'both', feeders: ['0110: от Комсомольской до ул. Ленина', '0120: от ул. Ленина до ул. Красноармейская', '0130: резерв (для 3510/3501)', '0170: от ПК-112(ул. Гагарина) до ст. Пионерская х/Чекистов', '0180: от ст. Пионерская до ПК 112 (ул Гагарина) х/ВГТЗ', '0190: ст. Пионерская до СИ перед въездом в СП-2'] },
   2: { type: 'both', feeders: ['0210: от северного въезда Центрального стадиона до п/ст №2', '0220: от п/ст №2 до Возрождения', '0230: от пл. Возрождения до проспекта Металлургов', 'Д-4: депо №4: Д-41, Д-42', '0240: от СИ Центрального стадиона оп. 244 до СИ п/ст 2 оп.219', '0250: от СИ п/ст 2 оп. 219 до СИ ост. Возрождения оп.192', '0260: от СИ ост. Возрождения оп. 192 до СИ перед ост.ЗКО оп.169', '0270: от СИ ост.ЗКО оп.169 до СИ (до рампы) ЗКО оп.164-165'] },
@@ -97,6 +98,9 @@ function AppInner() {
   const [customLines, setCustomLines] = useState<{ x: number, y: number }[][]>([]);
   const [currentLine, setCurrentLine] = useState<{ x: number, y: number }[]>([]);
 
+  // ИСТОРИЯ ДЛЯ ОТМЕНЫ ДЕЙСТВИЙ
+  const [history, setHistory] = useState<{ nodes: Node[], edges: Edge[], customLines: { x: number, y: number }[][] }[]>([]);
+
   const fileRef = useRef<HTMLInputElement>(null);
   const { screenToFlowPosition, setCenter } = useReactFlow();
 
@@ -118,11 +122,32 @@ function AppInner() {
     return () => clearTimeout(t);
   }, [nodes, edges, customLines, loaded]);
 
+  // Сохранение снимка текущего состояния
+  const saveToHistory = () => {
+    setHistory(prev => {
+      const newHistory = [...prev, { nodes: [...nodes], edges: [...edges], customLines: [...customLines] }];
+      if (newHistory.length > 30) return newHistory.slice(1);
+      return newHistory;
+    });
+  };
+
+  // Отмена действия
+  const undo = () => {
+    if (history.length === 0) return;
+    const previous = history[history.length - 1];
+    setNodes(previous.nodes);
+    setEdges(previous.edges);
+    setCustomLines(previous.customLines);
+    setHistory(prev => prev.slice(0, -1)); // Удаляем последний снимок из истории
+  };
+
   const onConnect = useCallback((c: Connection) => {
+    saveToHistory();
     setEdges((eds) => addEdge({ ...c, type: 'smoothstep', data: { network: 'both' } }, eds));
-  }, [setEdges]);
+  }, [setEdges, nodes, edges, customLines]);
 
   const addNode = (kind: NodeKind) => {
+    saveToHistory();
     const id = nanoid(8);
     const newNode: Node = {
       id, type: kind,
@@ -176,6 +201,7 @@ function AppInner() {
     setNodes((ns) => ns.map((n) => n.id === id ? { ...n, data: { ...n.data, ...patch } } : n));
   };
   const deleteNode = (id: string) => {
+    saveToHistory();
     setNodes((ns) => ns.filter((n) => n.id !== id));
     setEdges((es) => es.filter((e) => e.source !== id && e.target !== id));
     setSelected(null);
@@ -193,6 +219,7 @@ function AppInner() {
       const txt = await file.text();
       const data = JSON.parse(txt);
       if (Array.isArray(data.nodes) && Array.isArray(data.edges)) {
+        saveToHistory();
         setNodes(data.nodes); setEdges(data.edges); setSelected(null);
         if (data.customLines) setCustomLines(data.customLines);
         alert('Загружено объектов: ' + data.nodes.length);
@@ -225,7 +252,6 @@ function AppInner() {
                   onClick={() => handleSearchSelect(n)}
                   style={{ padding: '8px 10px', cursor: 'pointer', borderBottom: '1px solid #eee', fontSize: '13px' }}
                 >
-                  {/* ИСПРАВЛЕНА ОШИБКА TS 209 */}
                   <strong>{n.data.kind === 'substation' ? 'ТП' : ''} {String(n.data.label || '')}</strong>
                 </div>
               ))}
@@ -249,17 +275,25 @@ function AppInner() {
         </select>
         {admin && (
           <>
+            <button 
+              onClick={undo} 
+              disabled={history.length === 0}
+              style={{ background: history.length > 0 ? '#e67e22' : '#7f8c8d', opacity: history.length > 0 ? 1 : 0.5 }}
+            >
+              ↶ Отменить
+            </button>
             <button onClick={() => addNode('substation')}>+ ТП</button>
             <button onClick={() => addNode('rdz')}>+ РДЗ</button>
             <button onClick={() => addNode('si')}>+ СИ</button>
             <button onClick={() => addNode('junction')}>+ Узел</button>
             <button 
               onClick={() => {
-                setIsDrawing(!isDrawing);
                 if (isDrawing && currentLine.length > 1) {
+                  saveToHistory();
                   setCustomLines([...customLines, currentLine]);
-                  setCurrentLine([]);
                 }
+                setIsDrawing(!isDrawing);
+                setCurrentLine([]);
               }}
               style={{ background: isDrawing ? '#e67e22' : '#34495e' }}
             >
@@ -287,6 +321,7 @@ function AppInner() {
             setSelected(n.id);
             setModalNode(n);
           }}
+          onNodeDragStop={admin ? () => saveToHistory() : undefined}
           onPaneClick={(e) => {
             if (!isDrawing) {
               setSelected(null);
